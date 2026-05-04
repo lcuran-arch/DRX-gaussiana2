@@ -1,0 +1,9 @@
+{
+  "name": "XRD Mega-Analyzer PhD",
+  "description": "Professional XRD (X-Ray Diffraction) analysis tool with Gaussian peak fitting, Scherrer size calculation, and stacked pattern visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "file_upload",
+    "data_visualization"
+  ]
+}
